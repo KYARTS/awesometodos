@@ -17,7 +17,7 @@ app.use("/api", router);
 app.use(express.static(path.join(__dirname, '../client/vite-app/dist')));
 
 // Change "/" to "*" to handle all routes
-app.get("*", (req, res) => {
+app.get("*path", (req, res) => {
   res.sendFile(path.join(__dirname, '../client/vite-app/dist/index.html'));
 });
 
